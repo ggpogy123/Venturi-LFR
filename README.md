@@ -13,10 +13,10 @@ A high speed competition line follower and maze solver using a custom 4 layer pc
 ## Pictures
 
 ### 3D Renders
-![](cad/renders/isometric-front.png)
-![](cad/renders/isometric-rear.png)
-![](cad/renders/side-view.png)
-![](cad/renders/bottom-view.png)
+![](cad/renders/corner%20front.png)
+![](cad/renders/corner%20rear.png)
+![](cad/renders/side.png)
+![](cad/renders/bottom.png)
 
 ### CAD
 Public Onshape link: [Onshape](https://cad.onshape.com/documents/1fdc5a284983d8eb584cbcbe/w/a498cb517054fa9aad60d7d8/e/5e87c361d0549f8b9fa3e399?renderMode=0&uiState=6b34dec1542bd9e0937c3572). Step file is in [cad/venturi.step](cad/venturi.step) and the 6 stl files are in [cad/stl/](cad/stl/).
