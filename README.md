@@ -19,7 +19,7 @@ A high speed competition line follower and maze solver using a custom 4 layer pc
 ![](cad/renders/bottom-view.png)
 
 ### CAD
-Public Onshape link: [Onshape](https://cad.onshape.com/documents/1fdc5a284983d8eb584cbcbe/w/a498cb517054fa9aad60d7d8/e/5e87c361d0549f8b9fa3e399?renderMode=0&uiState=6b34dec1542bd9e0937c3572). Step file is in [cad/venturi-full-assembly.step](cad/venturi-full-assembly.step) and the 6 stl files are in [cad/stl/](cad/stl/).
+Public Onshape link: [Onshape](https://cad.onshape.com/documents/1fdc5a284983d8eb584cbcbe/w/a498cb517054fa9aad60d7d8/e/5e87c361d0549f8b9fa3e399?renderMode=0&uiState=6b34dec1542bd9e0937c3572). Step file is in [cad/venturi.step](cad/venturi.step) and the 6 stl files are in [cad/stl/](cad/stl/).
 
 ## Pinout (ESP32-S3-WROOM-1) (Added with the help of ai for cleaner formatting)
 

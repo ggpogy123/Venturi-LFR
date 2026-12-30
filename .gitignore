@@ -22,3 +22,4 @@ desktop.ini
 *.swp
 *.tmp
 .vscode/
+.history/
