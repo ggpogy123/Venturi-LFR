@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "venturi") (type "KiCad") (uri "C:/Users/Ranja/Desktop/projects/lfr/hardware/lib/venturi.kicad_sym") (options "") (descr ""))
+)

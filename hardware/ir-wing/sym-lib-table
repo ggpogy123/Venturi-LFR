@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "venturi")(type "KiCad")(uri "${KIPRJMOD}/../lib/venturi.kicad_sym")(options "")(descr "Venturi custom symbols (AT8236, ICM-42688-P, TCRT5000)"))
+)

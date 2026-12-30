@@ -1,0 +1,24 @@
+# KiCad temporary, lock, and backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+
+# Arduino / build outputs
+build/
+*.elf
+*.bin
+*.map
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
